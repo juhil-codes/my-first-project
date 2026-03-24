@@ -1,0 +1,9 @@
+# My First Project 🚀
+
+This is my first GitHub project.
+
+## About
+This is a simple personal introduction website created using HTML.
+
+## Author
+Juhil Kumari
